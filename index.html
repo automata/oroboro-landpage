@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>oroboro labs</title>
+  <meta property="og:title" content="oroboro labs">
+  <meta property="og:image" content="static/oroboro.svg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'><rect width='1' height='1' fill='black'/></svg>">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #000;
+      transition: background 1s;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    img {
+      max-width: 90%;
+      max-height: 90vh;
+      cursor: pointer;
+      transition: filter 1s;
+      filter: invert(1);
+    }
+    body.light {
+      background: #fff;
+    }
+    body.light img {
+      filter: none;
+    }
+  </style>
+</head>
+<body>
+  <img src="static/oroboro.svg" alt="oroboro" onclick="document.body.classList.toggle('light')">
+</body>
+</html>
